@@ -1,0 +1,41 @@
+{
+  "status": {
+    "online": true,
+    "message": "Server läuft stabil",
+    "ping": 42,
+    "last_update": "2026-04-11 21:45"
+  },
+
+  "changelog": [
+    {
+      "version": "1.2.0",
+      "date": "2026-04-10",
+      "changes": [
+        "Neues Login-System hinzugefügt",
+        "UI verbessert",
+        "Bugfixes"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-04-05",
+      "changes": [
+        "Statusanzeige überarbeitet",
+        "GitHub-API verbessert"
+      ]
+    }
+  ],
+
+  "messages": [
+    {
+      "from": "System",
+      "text": "Willkommen in der PW Status App!",
+      "timestamp": "2026-04-11 20:00"
+    },
+    {
+      "from": "JP",
+      "text": "Server wird morgen gewartet.",
+      "timestamp": "2026-04-11 18:30"
+    }
+  ]
+}
